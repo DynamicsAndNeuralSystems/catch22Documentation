@@ -302,6 +302,24 @@
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
   },
+  "doi:10.1007/978-3-032-16889-4_2": {
+   "doi": "10.1007/978-3-032-16889-4_2",
+   "openalex": "W7162248594",
+   "title": "Adaptive Simulation Modeling of Intertwined Supply Networks with Demand Uncertainty in Disruptions",
+   "year": 2026,
+   "authors": [
+    "Roshan",
+    "Olivares-Aguila",
+    "ElMaraghy"
+   ],
+   "venue": "Lecture notes in mechanical engineering",
+   "type": "journal",
+   "pubdate": "2026-05-26",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "No mention: catch22 is absent from the text and from the 21-entry reference list.",
+   "note": "Spurious OpenAlex citation link (supply-network simulation chapter)"
+  },
   "doi:10.1007/978-3-032-16889-4_58": {
    "doi": "10.1007/978-3-032-16889-4_58",
    "openalex": "W7162259196",
@@ -318,6 +336,24 @@
    "first_seen": "2026-09-30",
    "verdict": "B",
    "evidence": "'compares four feature extraction methods (PAA, PCA, catch22, tsfresh)'"
+  },
+  "doi:10.1007/978-3-032-16889-4_80": {
+   "doi": "10.1007/978-3-032-16889-4_80",
+   "openalex": "W7162258632",
+   "title": "A Prototype System Integration Solution for Limp Fabric Handling Utilizing Reconfigurable and Scalable Grippers",
+   "year": 2026,
+   "authors": [
+    "Alebooyeh",
+    "Urbanic",
+    "Vo"
+   ],
+   "venue": "Lecture notes in mechanical engineering",
+   "type": "journal",
+   "pubdate": "2026-05-26",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "No mention: catch22 is absent from the chapter page and from the 16 references deposited with Crossref.",
+   "note": "Spurious OpenAlex citation link (fabric-handling gripper chapter); read in browser (Springer)"
   },
   "doi:10.1007/978-3-032-25305-7_13": {
    "doi": "10.1007/978-3-032-25305-7_13",
@@ -530,6 +566,27 @@
    "verdict": "B",
    "evidence": "Two time series classification algorithms are selected to evaluate the original and permuted datasets: Mini-Rocket [4] and Catch-22 [12].",
    "note": "One of two classifiers used to probe the benchmark"
+  },
+  "doi:10.1007/s00170-026-19485-5": {
+   "doi": "10.1007/s00170-026-19485-5",
+   "openalex": "W7124418721",
+   "title": "A framework for decomposing process noise in fineblanking",
+   "year": 2026,
+   "authors": [
+    "Unterberg",
+    "Becker",
+    "Schweinshaupt",
+    "Niemietz"
+   ],
+   "venue": "The International Journal of Advanced Manufacturing Technology",
+   "type": "journal",
+   "pubdate": "2026-11-19",
+   "first_seen": "2026-12-01",
+   "verdict": "A",
+   "on_page": true,
+   "section": "🏭 Industry, energy and chemistry",
+   "note": "published version of doi:10.21203/rs.3.rs-8609227/v1",
+   "evidence": "Subsequently, the Python library catch22 [20] was used to extract features from each shearing phase due to its fast feature calculation and minimal between-feature correlation [21]."
   },
   "doi:10.1007/s00180-025-01703-5": {
    "doi": "10.1007/s00180-025-01703-5",
@@ -962,6 +1019,24 @@
    "first_seen": "2026-09-30",
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
+  },
+  "doi:10.1016/j.chemolab.2026.105949": {
+   "doi": "10.1016/j.chemolab.2026.105949",
+   "openalex": "W7240538325",
+   "title": "Process evidence transformation and TabPFN contextual inference for extremely few-shot fault diagnosis in industrial processes",
+   "year": 2026,
+   "authors": [
+    "Qiu",
+    "Jia",
+    "Liang"
+   ],
+   "venue": "Chemometrics and Intelligent Laboratory Systems",
+   "type": "journal",
+   "pubdate": "2026-11-01",
+   "first_seen": "2026-12-01",
+   "verdict": "U",
+   "evidence": "",
+   "note": "ScienceDirect returned 403 to the browser; no arXiv copy found"
   },
   "doi:10.1016/j.cja.2026.104159": {
    "doi": "10.1016/j.cja.2026.104159",
@@ -1402,6 +1477,24 @@
    "first_seen": "2026-09-30",
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
+  },
+  "doi:10.1016/j.physa.2026.132263": {
+   "doi": "10.1016/j.physa.2026.132263",
+   "openalex": "W7234083550",
+   "title": "Monotonic structure and boundary geometry of branch length similarity entropy profiles",
+   "year": 2026,
+   "authors": [
+    "Lee",
+    "Park",
+    "An"
+   ],
+   "venue": "Physica A Statistical Mechanics and its Applications",
+   "type": "journal",
+   "pubdate": "2026-11-16",
+   "first_seen": "2026-12-01",
+   "verdict": "U",
+   "evidence": "",
+   "note": "ScienceDirect returned 403 to the browser; no arXiv copy found"
   },
   "doi:10.1016/j.procir.2026.02.139": {
    "doi": "10.1016/j.procir.2026.02.139",
@@ -2235,6 +2328,23 @@
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
   },
+  "doi:10.1109/icbda69616.2026.11762848": {
+   "doi": "10.1109/icbda69616.2026.11762848",
+   "openalex": "W7226009075",
+   "title": "Classifying Unequal Length Time Series with HIVE-COTE 2.0",
+   "year": 2026,
+   "authors": [
+    "Middlehurst",
+    "Bagnall"
+   ],
+   "venue": "IEEE International Conference on Big Data Analytics (ICBDA)",
+   "type": "conference",
+   "pubdate": "2026-04-01",
+   "first_seen": "2026-12-01",
+   "verdict": "B",
+   "evidence": "Catch22 [43] is a feature-based approach that transforms each series into 22 discriminatory features, then trains a random forest classifier on these features.",
+   "note": "Read in browser (IEEE Xplore). One of two proxy classifiers (with 1-NN DTW) used to choose how to truncate UCR datasets"
+  },
   "doi:10.1109/iccbdai66607.2025.11388398": {
    "doi": "10.1109/iccbdai66607.2025.11388398",
    "openalex": "W7130395855",
@@ -2619,6 +2729,25 @@
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
   },
+  "doi:10.1109/smc63593.2026.11788310": {
+   "doi": "10.1109/smc63593.2026.11788310",
+   "openalex": "W7239731205",
+   "title": "An Experimental Study on Time Series Classification via Visual Representations and Pre-Trained Vision Models",
+   "year": 2026,
+   "authors": [
+    "Zhang",
+    "Li",
+    "Lv",
+    "Yao"
+   ],
+   "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+   "type": "conference",
+   "pubdate": "2026-10-01",
+   "first_seen": "2026-12-01",
+   "verdict": "B",
+   "evidence": "We compared our proposed framework against five representative time-series classification algorithms from the aeon library: ROCKET [19], ShapeletTransform [20], Time-SeriesForest [11], Catch22 [21], and K-nearest neighbors [22].",
+   "note": "Read in browser (IEEE Xplore)"
+  },
   "doi:10.1109/snams60348.2023.10375473": {
    "doi": "10.1109/snams60348.2023.10375473",
    "title": "The Impact of Imputation Methods on the Classification of Household Devices from Electricity Usage Time Series",
@@ -2724,6 +2853,25 @@
    "first_seen": "2026-09-30",
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
+  },
+  "doi:10.1109/wimob70978.2026.11777973": {
+   "doi": "10.1109/wimob70978.2026.11777973",
+   "openalex": "W7234982112",
+   "title": "Z-ROCKET: A Lightweight Method for Whole-Time-Series Anomaly Detection Using Random Convolutional Kernels",
+   "year": 2026,
+   "authors": [
+    "Rüb",
+    "Farrag",
+    "Lipps",
+    "Schotten"
+   ],
+   "venue": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",
+   "type": "conference",
+   "pubdate": "2026-10-01",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Frequently discussed approaches include Matrix Profile (MP) [10] and Catch22 features [11].",
+   "note": "Read in browser (IEEE Xplore); related work only"
   },
   "doi:10.1111/exsy.70148": {
    "doi": "10.1111/exsy.70148",
@@ -2972,6 +3120,25 @@
    "verdict": "U",
    "evidence": "Full text unreachable by script; OpenAlex abstract does not mention catch22, so its role is unknown"
   },
+  "doi:10.1145/3821664": {
+   "doi": "10.1145/3821664",
+   "openalex": "W7239847838",
+   "title": "Evaluating Responders to Social Interaction Therapy Using Audio-Location Mobile Sensing",
+   "year": 2026,
+   "authors": [
+    "Pillai",
+    "Nepal",
+    "Holden",
+    "Depp"
+   ],
+   "venue": "Proceedings of the ACM on Human-Computer Interaction",
+   "type": "conference",
+   "pubdate": "2026-08-31",
+   "first_seen": "2026-12-01",
+   "verdict": "B",
+   "evidence": "To predict treatment response (responders vs. non-responders), we employed three predictive modeling strategies: Catch22, tsfresh, and Mini-rocket (Section 4.2).",
+   "note": "Read in browser (ACM DL). One of three feature extractors compared; tsfresh and MiniRocket did better"
+  },
   "doi:10.1145/3831694": {
    "doi": "10.1145/3831694",
    "openalex": "W7197009812",
@@ -3022,6 +3189,26 @@
    "verdict": "B",
    "evidence": "T3, catch22 [35], tests whether the result depends on a learned representation.",
    "note": "Read from arXiv 2608.30113; one of several representations"
+  },
+  "doi:10.1162/imag.a.1453": {
+   "doi": "10.1162/imag.a.1453",
+   "openalex": "W7223201575",
+   "pmid": "43054672",
+   "title": "Sample size critically shapes the reliability of EEG case–control findings in psychiatry",
+   "year": 2026,
+   "authors": [
+    "Ebadi",
+    "Kaderi",
+    "Rodríguez‐Herreros",
+    "Chabane"
+   ],
+   "venue": "Imaging Neuroscience",
+   "type": "journal",
+   "pubdate": "2026-11-17",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "In addition, we incorporated metrics from the CAnonical time series CHaracteristics (Catch22) toolbox (Lubba et al., 2019).",
+   "note": "catch24 makes up 24 of 103 EEG features per channel; described as 'an exploratory complement'"
   },
   "doi:10.1177/10711813251374551": {
    "doi": "10.1177/10711813251374551",
@@ -3506,7 +3693,8 @@
    "evidence": "Subsequently, the Python library catch22 [20] was used to extract features from each shearing phase due to its fast feature calculation and minimal between-feature correlation [21].",
    "note": "",
    "section": "Industry, energy and chemistry",
-   "confidence": 0.85
+   "confidence": 0.85,
+   "published_as": "10.1007/s00170-026-19485-5"
   },
   "doi:10.21203/rs.3.rs-9189120/v1": {
    "doi": "10.21203/rs.3.rs-9189120/v1",
@@ -3640,6 +3828,25 @@
    "verdict": "C",
    "evidence": "we extend each constituent having DT activity labels, once represented as a dataless durative constituent, with Catch22 features as data payloads for the mined durative constituents.",
    "note": "Read from arXiv 2505.23624; catch22 summaries attached to mined temporal patterns inside a larger explainable-learning method"
+  },
+  "doi:10.23919/fruct72713.2026.11787745": {
+   "doi": "10.23919/fruct72713.2026.11787745",
+   "openalex": "W7238868446",
+   "title": "Intelligent Analysis of EEG Data for Attention Concentration and Mind Wandering Classification",
+   "year": 2026,
+   "authors": [
+    "Romaniuk",
+    "Kashevnik"
+   ],
+   "venue": "Conference of Open Innovations Association (FRUCT)",
+   "type": "conference",
+   "pubdate": "2026-11-01",
+   "first_seen": "2026-12-01",
+   "verdict": "A",
+   "evidence": "Catch22, a fixed set of 22 statistics describing the shape of a time series [18], was calculated for the minute-by-minute sequence of each EEG feature and added to the mean level and measures of within-block change.",
+   "note": "Read in browser (IEEE Xplore). catch22 of each EEG feature's minute-by-minute sequence is the core of the temporal representation; the catch22 columns alone gave the highest macro-F1 in the feature-family analysis. FRUCT proceedings are open access (fruct.org), so labelled green by hand although OpenAlex says closed",
+   "section": "Neuroimaging",
+   "confidence": 0.75
   },
   "doi:10.23919/spa61993.2024.10715636": {
    "doi": "10.23919/spa61993.2024.10715636",
@@ -3997,6 +4204,24 @@
    "verdict": "B",
    "evidence": "'the least effective model was the Catch22 Classifier' — one of several classifiers (abstract)"
   },
+  "doi:10.3390/electronics15225324": {
+   "doi": "10.3390/electronics15225324",
+   "openalex": "W7233840307",
+   "title": "Electrocardiogram Emotion Recognition Using ROCKET with Subject-Aware Dual-View Kernel-Group Pruning",
+   "year": 2026,
+   "authors": [
+    "Liu",
+    "Li",
+    "Wang"
+   ],
+   "venue": "Electronics",
+   "type": "journal",
+   "pubdate": "2026-11-16",
+   "first_seen": "2026-12-01",
+   "verdict": "B",
+   "evidence": "Statistical, catch22, interval and compact Inception rows denote the corresponding classifiers.",
+   "note": "Catch22-RF and Catch22-RBF-SVM are baselines against a ROCKET-based ECG emotion-recognition method"
+  },
   "doi:10.3390/logics3030009": {
    "doi": "10.3390/logics3030009",
    "openalex": "W4413133229",
@@ -4144,6 +4369,42 @@
    "verdict": "D",
    "evidence": "Lubba, C.H.; Sethi, S.S.; Knaute, P.; Schultz, S.R.; Fulcher, B.D.; Jones, N.S. catch22: CAnonical Time-series CHaracteristics.",
    "note": "Read in browser (MDPI); Reference-list citation only (no use of catch22 in the text)"
+  },
+  "doi:10.3390/s26237421": {
+   "doi": "10.3390/s26237421",
+   "openalex": "W7239345914",
+   "title": "Physical–Semantic Multimodal Sensing with Large Language Models for Cross-Scale State Modeling and Prediction",
+   "year": 2026,
+   "authors": [
+    "Chenjia",
+    "Chen",
+    "Zhou",
+    "Wang"
+   ],
+   "venue": "Sensors",
+   "type": "journal",
+   "pubdate": "2026-11-24",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "Furthermore, canonical time-series feature descriptors inspired by the Catch22 collection [40] (including rolling standard deviation deviance as defined in Equation (2), autocorrelation decay, and distribution skewness) are computed to capture statistical deviance without losing distributional fidelity.",
+   "note": "A few catch22-inspired descriptors; full catch22 is listed as future work"
+  },
+  "doi:10.34229/1028-0979-2026-5-5": {
+   "doi": "10.34229/1028-0979-2026-5-5",
+   "openalex": "W7224080837",
+   "title": "Гібридний підхід до виявлення рідкісних імпульсних подій у зашумлених часових рядах на основі неперервного профілю відстаней та алгоритму Random Forest",
+   "year": 2026,
+   "authors": [
+    "Гулівець",
+    "Babets"
+   ],
+   "venue": "International Scientific Technical Journal Problems of Control and Informatics",
+   "type": "journal",
+   "pubdate": "2026-10-28",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "де m — загальна кількість ознак, що характеризують форму, амплітудні та статистичні властивості сигналу в околі піка-кандидата [21–25].",
+   "note": "Read in browser (journal PDF, Ukrainian). catch22 is ref 21 in a group citation for local peak features; the features used are their own"
   },
   "doi:10.37537/rev.elektron.10.1.227.2026": {
    "doi": "10.37537/rev.elektron.10.1.227.2026",
@@ -5163,6 +5424,60 @@
    "evidence": "Interpretable methods: catch22 [38], ProSeNet [43], VQShape [59], TOTEM [55].",
    "note": "Baseline"
   },
+  "doi:10.48550/arxiv.2611.18190": {
+   "doi": "10.48550/arxiv.2611.18190",
+   "openalex": "W7234578731",
+   "title": "MarathonTS: a benchmark of long synthetic time series from window assembly and long-series generators",
+   "year": 2026,
+   "authors": [
+    "Varshavskiy",
+    "Shulgin",
+    "Khalilbekov",
+    "Boboeva"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "pubdate": "2026-11-13",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "through precision, recall, density and coverage in a feature space [Naeem et al., 2020], and through hand-crafted statistics of the series such as catch22 [Lubba et al., 2019].",
+   "note": "Background on fidelity measures for synthetic time series"
+  },
+  "doi:10.48550/arxiv.2611.24792": {
+   "doi": "10.48550/arxiv.2611.24792",
+   "openalex": "W7236860238",
+   "title": "Self-supervised behavior encoders rarely beat a training-free baseline",
+   "year": 2026,
+   "authors": [
+    "Chen"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "pubdate": "2026-11-18",
+   "first_seen": "2026-12-01",
+   "verdict": "B",
+   "evidence": "We also compare with MiniRocket and catch22 [5, 11].",
+   "note": "catch24 (aeon) is a generic time-series baseline for animal-behaviour representation benchmarks"
+  },
+  "doi:10.48550/arxiv.2611.28348": {
+   "doi": "10.48550/arxiv.2611.28348",
+   "openalex": "W7239442813",
+   "title": "SMAD: A Semantics-Guided Multi-Agent Framework for Unsupervised Time-Series Anomaly Detection",
+   "year": 2026,
+   "authors": [
+    "Liu",
+    "Wang",
+    "Hu",
+    "Pan"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "pubdate": "2026-11-20",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "For a univariate time series these are the 22 catch22 features (Lubba et al., 2019).",
+   "note": "catch22 is the retrieval key ('anchor features') for detector cards in a multi-agent anomaly-detection framework; a component, not the representation the results rest on"
+  },
   "doi:10.5194/bg-18-4059-2021": {
    "doi": "10.5194/bg-18-4059-2021",
    "title": "The motion of trees in the wind: a data synthesis",
@@ -5286,6 +5601,22 @@
    "first_seen": "2026-09-30",
    "verdict": "A",
    "evidence": "'We extract time series features from the segments with the Catch22 toolbox'"
+  },
+  "doi:10.58088/8h6c-y578": {
+   "doi": "10.58088/8h6c-y578",
+   "openalex": "W7235258144",
+   "title": "Learning longitudinal patient representations for improved subtyping",
+   "year": 2026,
+   "authors": [
+    "Mottalib"
+   ],
+   "venue": "Library, Museums and Press - UDSpace (University of Delaware)",
+   "type": "journal",
+   "pubdate": "2026-11-17",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Lubba et al. [57] showed their method catch22 tailors the feature set filtering the outcome of the HCTSA [56] into a set of 22 characteristics.",
+   "note": "University of Delaware thesis; related-work survey only"
   },
   "doi:10.64898/2026.02.04.26345559": {
    "doi": "10.64898/2026.02.04.26345559",
@@ -5477,6 +5808,25 @@
    "verdict": "B",
    "evidence": "'Two independent feature sets were extracted: the Catch22 time-series characteristics and a comprehensive set ... from the CCS toolbox' (abstract)"
   },
+  "doi:10.64898/2026.11.18.767737": {
+   "doi": "10.64898/2026.11.18.767737",
+   "openalex": "W7237114875",
+   "title": "MLE EEG Toolbox: A Personal AI Laboratory Assistant for Literature-Informed and Reproducible M/EEG Research",
+   "year": 2026,
+   "authors": [
+    "Liu",
+    "Chen",
+    "Wan",
+    "Wang"
+   ],
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint",
+   "pubdate": "2026-11-20",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "More extensive time-series characterization is supported through catch22 and, optionally, highly comparative time-series analysis (hctsa), enabling the extraction of features describing multiple statistical and dynamical properties of electrophysiological signals",
+   "note": "M/EEG toolbox that wraps catch22 as one analysis module"
+  },
   "doi:10.7554/elife.106194.1": {
    "doi": "10.7554/elife.106194.1",
    "openalex": "W4410550617",
@@ -5647,6 +5997,23 @@
    "section": "General",
    "confidence": 0.85
   },
+  "openalex:W7202101843": {
+   "openalex": "W7202101843",
+   "title": "Using Graphs Neural Networks to update the forecast",
+   "year": 2026,
+   "authors": [
+    "Silva"
+   ],
+   "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "type": "journal",
+   "pubdate": "2026-07-17",
+   "first_seen": "2026-12-01",
+   "verdict": "A",
+   "evidence": "The node-feature representation used throughout this work is based on catch22 (CAnonical Time-series CHaracteristics) [25], a curated set of 22 features selected for their discriminative power and low mutual redundancy across diverse time-series classification tasks.",
+   "note": "University of Porto MSc thesis (André Costa e Silva); catch24 (pycatch22) plus three scale anchors as GNN node features for retail demand forecasting. Reference hand-edited to 'Costa e Silva, Thesis, University of Porto'",
+   "section": "Finance and databases",
+   "confidence": 0.85
+  },
   "openalex:W7204607240": {
    "openalex": "W7204607240",
    "title": "On the warp and woof of pattern discovery in geographic time series : a methodological framework for unsupervised learning with dynamic time warping in a geospatial context",
@@ -5743,6 +6110,90 @@
    "verdict": "D",
    "evidence": "The comparisons therefore concern these implementations and their scaling and reduction steps, not catch22, hctsa, or the workflow of Kreienkamp et al. (2025).",
    "note": "Thesis; explicitly not using catch22"
+  },
+  "openalex:W7233528086": {
+   "openalex": "W7233528086",
+   "title": "ASCENSION: Autoencoder-Based Latent Space Class Expansion for Time Series Data Augmentation",
+   "year": 2026,
+   "authors": [
+    "Joubaud",
+    "Olekhnovitch",
+    "Bolling",
+    "ZOTOV"
+   ],
+   "venue": "Transactions on machine learning research",
+   "type": "journal",
+   "pubdate": "2026-09-01",
+   "first_seen": "2026-12-01",
+   "verdict": "U",
+   "evidence": "",
+   "note": "TMLR paper on OpenReview, which showed a browser-verification check; no arXiv or HAL copy found"
+  },
+  "openalex:W7236508725": {
+   "openalex": "W7236508725",
+   "title": "AutoDA-Timeseries: Automated Data Augmentation for Time Series",
+   "year": 2026,
+   "authors": [
+    "Dou",
+    "Yao",
+    "Xie",
+    "Wen"
+   ],
+   "venue": "International Conference on Learning Representations",
+   "type": "conference",
+   "pubdate": "2026-04-20",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "Following the prior work (Qiu et al., 2024), we extracted 24 descriptive statistics for each time series in the original dataset, forming a feature vector",
+   "note": "ICLR 2026 (AutoDA-Timeseries): catch22-based feature vector conditions the augmentation policy, with a feature-group ablation. Borderline A: Ben may want this under Algorithms",
+   "confidence": 0.6
+  },
+  "openalex:W7236936974": {
+   "openalex": "W7236936974",
+   "title": "Exploring patient generated health data in fibromyalgia: Statistical and machine learning approaches to chronic pain and physical activity",
+   "year": 2026,
+   "authors": [
+    "Jenssen"
+   ],
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "type": "journal",
+   "pubdate": "2026-04-10",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "To further expand the feature space, catch22 canonical time series characteristics [293] were also incorporated.",
+   "note": "UiT doctoral thesis (fibromyalgia); read from the repository PDF; 84 'Catch22-inspired' features among 561 engineered features in one chapter on pain prediction"
+  },
+  "openalex:W7238706499": {
+   "openalex": "W7238706499",
+   "title": "Ranking Time Series using a Time Warping Ideal Point Model",
+   "year": 2026,
+   "authors": [
+    "Zoroddu",
+    "Humbert",
+    "Oudre"
+   ],
+   "venue": "International Conference on Machine Learning",
+   "type": "conference",
+   "pubdate": "2026-09-29",
+   "first_seen": "2026-12-01",
+   "verdict": "B",
+   "evidence": "we consider feature-based representations obtained with Catch22 (Lubba et al., 2019) and ROCKET (Dempster et al., 2020), two widely used time-series feature extractors.",
+   "note": "ICML 2026; catch22 feeds baseline rankers (RankNet, RankSVM, L2 ideal-point model)"
+  },
+  "openalex:W7240111262": {
+   "openalex": "W7240111262",
+   "title": "Analysis of continual learning strategies for human activity recognition using imu sensors",
+   "year": 2026,
+   "authors": [
+    "Machado"
+   ],
+   "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "type": "journal",
+   "pubdate": "2026-01-01",
+   "first_seen": "2026-12-01",
+   "verdict": "U",
+   "evidence": "",
+   "note": "UFC (Brazil) dissertation; repositorio.ufc.br did not respond"
   },
   "url:https://arxiv.org/abs/2303.16117": {
    "url": "https://arxiv.org/abs/2303.16117",
