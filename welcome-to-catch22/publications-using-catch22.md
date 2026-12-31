@@ -93,6 +93,8 @@ _in addition to:_
 
 * Decompose process noise in fineblanking from force signals.
   * [📗 <mark style="color:green;">Unterberg et al.,</mark> _<mark style="color:green;">The International Journal of Advanced Manufacturing Technology</mark>_ <mark style="color:green;">(2026).</mark>](https://doi.org/10.1007/s00170-026-19485-5)
+* Diagnose inter-turn short circuits in synchronous machines from the external magnetic field, training on finite-element simulations and testing on measurements.
+  * [📗 <mark style="color:green;">Talbaoui et al.,</mark> _<mark style="color:green;">Symposium de Génie Électrique (SGE)</mark>_ <mark style="color:green;">(2025).</mark>](https://univ-artois.hal.science/hal-05144834v1)
 * Group electric-vehicle charging sites into archetypes of usage across the U.S.
   * [📙 <mark style="color:orange;">Nikhal et al.,</mark> _<mark style="color:orange;">arXiv</mark>_ <mark style="color:orange;">(2025).</mark>](https://doi.org/10.48550/arxiv.2510.26910)
 * Detect inter-turn short-circuit faults in synchronous machines from external magnetic-field signals.
